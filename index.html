@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoShare - Share Your Moments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📸 PhotoShare</h1>
+            <p>Bagikan momen terbaik Anda dengan teman-teman</p>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active">🏠 Home</a>
+                <a href="gallery.html" class="nav-link">🖼️ Gallery</a>
+                <a href="profile.html" class="nav-link">👤 Profile</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Photo Sharing Section -->
+            <div class="photo-section">
+                <div class="photo-card">
+                    <h2>📷 Ambil Foto Sekarang</h2>
+                    <p>Bagikan momen Anda dengan lokasi yang tepat</p>
+                    
+                    <div class="camera-section">
+                        <div id="cameraPreview" class="camera-container">
+                            <video id="videoElement" autoplay muted></video>
+                            <canvas id="canvasElement" style="display: none;"></canvas>
+                            <div class="camera-overlay">
+                                <button id="capturePhoto" class="btn btn-capture">📸 Ambil Foto</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-controls">
+                        <button id="startCamera" class="btn btn-primary">
+                            📷 Buka Kamera
+                        </button>
+                        <button id="stopCamera" class="btn btn-secondary" disabled>
+                            ⏹️ Tutup Kamera
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Location Info -->
+            <div class="location-section">
+                <div class="location-card">
+                    <h3>📍 Lokasi Anda</h3>
+                    <div id="locationData" class="location-content">
+                        <p>Klik "Dapatkan Lokasi" untuk menampilkan posisi Anda</p>
+                        <button id="getLocation" class="btn btn-location">📍 Dapatkan Lokasi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Photos -->
+            <div class="gallery-section">
+                <h2>🖼️ Foto Terbaru</h2>
+                <div id="photoGallery" class="photo-gallery">
+                    <div class="no-photos">
+                        <p>Belum ada foto yang diambil</p>
+                        <p><small>Ambil foto pertama Anda!</small></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Share Options -->
+            <div class="share-section">
+                <h2>📤 Bagikan Foto</h2>
+                <div class="share-options">
+                    <button id="shareToSocial" class="btn btn-share">📱 Share ke Social Media</button>
+                    <button id="downloadPhoto" class="btn btn-download" disabled>💾 Download Foto</button>
+                    <button id="saveToGallery" class="btn btn-save" disabled>🖼️ Simpan ke Gallery</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2024 PhotoShare - Share your beautiful moments</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

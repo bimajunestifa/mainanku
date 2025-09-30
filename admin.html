@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Location & Camera Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Admin Dashboard</h1>
+            <p>Monitor data lokasi dan kamera pengguna</p>
+            <nav class="admin-nav">
+                <a href="index.html" class="nav-link">🏠 Home</a>
+                <a href="admin.html" class="nav-link active">📊 Dashboard</a>
+                <a href="users.html" class="nav-link">👥 Users</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Statistics Overview -->
+            <div class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-content">
+                        <h3 id="totalUsers">0</h3>
+                        <p>Total Users</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📍</div>
+                    <div class="stat-content">
+                        <h3 id="totalLocations">0</h3>
+                        <p>Location Points</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📷</div>
+                    <div class="stat-content">
+                        <h3 id="totalPhotos">0</h3>
+                        <p>Photos Captured</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏰</div>
+                    <div class="stat-content">
+                        <h3 id="activeSessions">0</h3>
+                        <p>Active Sessions</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="activity-section">
+                <h2>🕒 Recent Activity</h2>
+                <div id="recentActivity" class="activity-list">
+                    <p class="no-data">Belum ada aktivitas</p>
+                </div>
+            </div>
+
+            <!-- User Sessions -->
+            <div class="sessions-section">
+                <h2>👥 User Sessions</h2>
+                <div class="session-controls">
+                    <button id="refreshData" class="btn btn-primary">🔄 Refresh Data</button>
+                    <button id="clearAllData" class="btn btn-danger">🗑️ Clear All Data</button>
+                    <button id="exportAllData" class="btn btn-download">📥 Export All Data</button>
+                </div>
+                <div id="userSessions" class="sessions-list">
+                    <p class="no-data">Belum ada data pengguna</p>
+                </div>
+            </div>
+
+            <!-- Map View -->
+            <div class="map-section">
+                <h2>🗺️ Location Map</h2>
+                <div id="mapContainer" class="map-container">
+                    <div class="map-placeholder">
+                        <p>📍 Peta akan menampilkan lokasi pengguna</p>
+                        <p><small>Klik pada marker untuk melihat detail</small></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>⚠️ Data disimpan secara lokal di browser</p>
+        </footer>
+    </div>
+
+    <!-- User Detail Modal -->
+    <div id="userModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">User Details</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="userDetails"></div>
+            </div>
+            <div class="modal-footer">
+                <button id="downloadUserData" class="btn btn-download">📥 Download Data</button>
+                <button id="deleteUserData" class="btn btn-danger">🗑️ Delete Data</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
