@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simulator Pertumbuhan Instagram</title>
+  <link rel="stylesheet" href="simulator-style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Simulator Pertumbuhan Instagram</h1>
+    <p class="lead">Masukkan parameter untuk melihat estimasi pertumbuhan follower secara simulatif. Ini hanya simulasi edukatif — bukan alat penambah follower.</p>
+
+    <form id="simForm">
+      <label>Follower awal
+        <input type="number" id="startFollowers" value="1000" min="0">
+      </label>
+
+      <label>Posting per minggu
+        <input type="number" id="postsPerWeek" value="3" min="0">
+      </label>
+
+      <label>Engagement rate (%)
+        <input type="number" id="engagementRate" value="3" step="0.1" min="0" max="100">
+      </label>
+
+      <label>Kualitas hashtag (1-10)
+        <input type="range" id="hashtagQuality" min="1" max="10" value="6">
+        <span id="hqVal">6</span>
+      </label>
+
+      <label>Periode simulasi (minggu)
+        <input type="number" id="weeks" value="12" min="1" max="104">
+      </label>
+
+      <button type="submit">Jalankan Simulasi</button>
+      <button type="button" id="resetBtn">Reset</button>
+    </form>
+
+    <section id="results" class="results hidden">
+      <h2>Hasil Simulasi</h2>
+      <canvas id="chart" width="800" height="300"></canvas>
+      <div class="summary">
+        <p>Follower akhir: <strong id="finalFollowers">-</strong></p>
+        <p>Total kenaikan: <strong id="gain">-</strong></p>
+      </div>
+    </section>
+
+    <footer>
+      <small>Catatan: Ini hanya simulasi berbasis aturan sederhana. Untuk strategi nyata, gunakan praktik organik dan kebijakan platform.</small>
+    </footer>
+  </main>
+  <script src="simulator.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#06b6d4;
+  --glass: rgba(255,255,255,0.03);
+}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:linear-gradient(180deg,var(--bg),#071023);
+  color:#e6eef6;
+}
+.container{
+  max-width:900px;margin:32px auto;padding:24px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6);
+}
+h1{margin:6px 0 8px;font-size:1.6rem}
+.lead{color:var(--muted);margin:0 0 18px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+label{display:flex;flex-direction:column;font-size:0.9rem}
+input[type=number],input[type=range]{padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.05);background:var(--card);color:inherit}
+button{grid-column:span 1;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#062029;font-weight:600;cursor:pointer}
+#resetBtn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.results{margin-top:20px}
+.hidden{display:none}
+canvas{width:100%;height:auto;background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);border-radius:8px}
+.summary{margin-top:10px;display:flex;gap:16px}
+footer{margin-top:18px;color:var(--muted)}
+#hqVal{font-weight:700;margin-left:8px}
