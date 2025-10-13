@@ -27,7 +27,7 @@
                     
                     <div class="camera-section">
                         <div id="cameraPreview" class="camera-container">
-                            <video id="videoElement" autoplay muted></video>
+                            <video id="videoElement" autoplay muted playsinline></video>
                             <canvas id="canvasElement" style="display: none;"></canvas>
                             <div class="camera-overlay">
                                 <button id="capturePhoto" class="btn btn-capture">📸 Ambil Foto</button>
@@ -36,12 +36,8 @@
                     </div>
 
                     <div class="photo-controls">
-                        <button id="startCamera" class="btn btn-primary">
-                            📷 Buka Kamera
-                        </button>
-                        <button id="stopCamera" class="btn btn-secondary" disabled>
-                            ⏹️ Tutup Kamera
-                        </button>
+                        <button id="startCamera" class="btn btn-primary">📷 Buka Kamera</button>
+                        <button id="stopCamera" class="btn btn-secondary" disabled>⏹️ Tutup Kamera</button>
                     </div>
                 </div>
             </div>
@@ -51,7 +47,7 @@
                 <div class="location-card">
                     <h3>📍 Lokasi Anda</h3>
                     <div id="locationData" class="location-content">
-                        <p>Klik "Dapatkan Lokasi" untuk menampilkan posisi Anda</p>
+                        <p>Klik tombol untuk menampilkan posisi Anda</p>
                         <button id="getLocation" class="btn btn-location">📍 Dapatkan Lokasi</button>
                     </div>
                 </div>
@@ -72,7 +68,7 @@
             <div class="share-section">
                 <h2>📤 Bagikan Foto</h2>
                 <div class="share-options">
-                    <button id="shareToSocial" class="btn btn-share">📱 Share ke Social Media</button>
+                    <button id="shareToSocial" class="btn btn-share" disabled>📱 Share ke Social Media</button>
                     <button id="downloadPhoto" class="btn btn-download" disabled>💾 Download Foto</button>
                     <button id="saveToGallery" class="btn btn-save" disabled>🖼️ Simpan ke Gallery</button>
                 </div>
@@ -84,6 +80,7 @@
         </footer>
     </div>
 
+    <!-- Script utama -->
     <script src="script.js"></script>
 </body>
 </html>
